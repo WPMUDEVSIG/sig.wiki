@@ -36,7 +36,7 @@ Channels have been created here to support development for plugins that are most
 
 We know there are details that are not stated here yet. What format do I use for documentation? What's the best way to keep my repo current with WPMU DEV updates? How do we finally get our enhancements to WPMU DEV? What if I write code or docs and they reject the PR? ... All of these questions will be addressed in this wiki separately, maybe in a new website with a FAQ. Please be patient. Thanks.
 
-### the github,the twitter,help github,help twitter,about github,about twitter
+### the github,the twitter,help github,help twitter,about github,about twitter,google group help google
 
-The SIG GitHub repo is here: https://github.com/WPMUDEVSIG (See the 'sig' repo for the SIG wiki, issues, etc) The SIG Twitter Account is here: https://twitter.com/WPMUDEVSIG
+The SIG GitHub repo is here: https://github.com/WPMUDEVSIG (See the 'sig' repo for the SIG wiki, issues, etc) The SIG Twitter Account is here: https://twitter.com/WPMUDEVSIG The Google Group is here: https://groups.google.com/d/forum/WPMUDEVSIG
 
